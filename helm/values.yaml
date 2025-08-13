@@ -2,5 +2,5 @@ petclinic:
   # This image tag can be automatically updated by invoking the workflow
   # included in this repository 
   image: quay.io/gfarache/test-todelete13
-  tag: latest 
+  tag: 38663918504525739052400d62838f7088ca2a38
   replicas: 1
